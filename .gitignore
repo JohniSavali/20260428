@@ -9,8 +9,8 @@ __pycache__/
 *.so
 .Python
 
-# Output directory
-output/
+# Output directory (commented out to include in repo)
+# output/
 
 # OS files
 .DS_Store
